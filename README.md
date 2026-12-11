@@ -24,6 +24,11 @@ En seguridad manejamos un control de acceso con funciones como `onlyOwner` y `on
 
 En la carpeta `Evidencias` manejamos las imagenes en donde vemos todo corriendo correctamente.
 
+## Explicacion de retirada automatica y funcionalidad libre
+
+No manejo una funcion especifica donde se retire a mano, en vez de eso lo que tengo es una funcion que detecta si el saldo ha alcanzado nuestro limite puesto a mano. Este envia el eth a el owner. Lo hago todo con la funcion comprobarUmbral() que llama al evento FondosRetirados, estas comprobaciones se llaman en todos los sitios donde entra ETH asi siempre que haya movimiento se puede detectar si se ha llegado al limite.
+Sobre la funcionalidad libre añadi un sistema de niveles en donde todos empezamos en nivel 1 pero con la funcion subirNivel() se puede subir de nivel gastando 0.5 JOY se cobra con transferFrom y hacemos el evento NivelSubido.
+
 ## Contratos
 
 **JoyfeToken** -> `0x1142E3Dd5a832C6a6CD01B3491A810f7C234824b` -> (https://sepolia.etherscan.io/address/0x1142E3Dd5a832C6a6CD01B3491A810f7C234824b#code) |
