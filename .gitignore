@@ -1,0 +1,14 @@
+node_modules/
+.env
+build/
+estado-sepolia.json
+GUIA_ESTUDIO.md
+scripts/
+test/
+package.json
+package-lock.json
+.env.example
+.vscode/
+GUIA_FUNCIONES.html
+cache/
+artifacts/
